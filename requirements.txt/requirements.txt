@@ -1,0 +1,9 @@
+pyttsx3
+speechrecognition
+sounddevice
+vosk
+pillow
+requests
+wikipedia
+pyautogui
+psutil

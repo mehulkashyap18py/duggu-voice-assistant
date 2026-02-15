@@ -1,0 +1,9 @@
+.gitignore
+dist/
+build/
+*.exe
+*.pkg
+__pycache__/
+
+
+
